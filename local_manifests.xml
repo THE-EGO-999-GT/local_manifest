@@ -8,7 +8,7 @@
     <remote name="swiitch-OFF-Lab" fetch="https://github.com/swiitch-OFF-Lab" clone-depth="1" />
 
     <!-- Device -->
-    <project path="device/xiaomi/haydn" name="device_xiaomi_haydn" remote="THE-EGO-999-GT" revision="inf" />
+    <project path="device/xiaomi/haydn" name="android_device_xiaomi_haydn" remote="THE-EGO-999-GT" revision="inf" />
 
     <!-- Device - Common -->
     <project path="device/xiaomi/sm8350-common" name="device_xiaomi_sm8350-common" remote="THE-EGO-999-GT" revision="inf-17" />
